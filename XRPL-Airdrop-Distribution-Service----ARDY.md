@@ -1,4 +1,4 @@
-# Airdrop Types
+# Airdrop Types 
 
 1. Full Drop - Drop tokens to any address with a trustline
 1. Zero Drop - Drop tokens to any address with a trustline with a zero balance
@@ -20,3 +20,4 @@
 1. Change the logic to check the last 100k transactions from the sending address.  If that address never sent to an address, consider it eligible.  Do not check the balance anymore.
 
 
+Yes, YOU can edit this page too!
