@@ -9,7 +9,7 @@
 1. Some people setup a significant number of XRP addresses just so they can collect massive amounts of a token during a single airdrop.  They normally push all tokens to a single address after the drop.  Appears automated.
 
 ### Remediation
-1. No strategy yet.   
+1. No good strategy yet.  Blacklisting individual addresses is in place but manual effort to find addresses.   Need an automated scan of the ledger for bad acting addresses.   
 
 ## The zero drop has issues because people move tokens out of their address and end up with a zero balance.
 ### Issues
